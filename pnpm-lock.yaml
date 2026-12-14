@@ -12,7 +12,7 @@ importers:
     devDependencies:
       resend:
         specifier: ^6.30.0
-        version: 6.43.2
+        version: 6.44.0
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -46,8 +46,8 @@ packages:
   postal-mime@2.7.6:
     resolution: {integrity: sha512-UUlyE2KlxmvwMGq060onF/VWU3zD6dVW31FwokQ5v26jWd35fbs2MoTFzh+jXnPwAyV2MULMKXcBInGOl5TO6Q==}
 
-  resend@6.43.2:
-    resolution: {integrity: sha512-6p5d378EKr3oe2dmtwszFv0kWp3+dOlN61ztcxkdPyTF60h/AQ29k3HE4goSdzhgZjtsf9915UvpWaPHPOrNLQ==}
+  resend@6.44.0:
+    resolution: {integrity: sha512-BktG4tggvUf2EL+A2xGJNOsuKz2+Y/NRV1ZlRGnAnK8Wjtdw9A9+pQVcEUWjWIiMhy1pu402fgC4PIO1VkfwLQ==}
     engines: {node: '>=20'}
     peerDependencies:
       '@react-email/render': '*'
@@ -77,7 +77,7 @@ snapshots:
 
   postal-mime@2.7.6: {}
 
-  resend@6.43.2:
+  resend@6.44.0:
     dependencies:
       postal-mime: 2.7.6
       standardwebhooks: 1.1.1
